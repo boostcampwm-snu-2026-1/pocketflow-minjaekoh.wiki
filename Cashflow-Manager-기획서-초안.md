@@ -54,7 +54,9 @@ Cashflow Manager는 단순 지출 기록을 넘어, 앞으로의 현금흐름을
 * **다가오는 지출:** 곧 결제일이 다가오는 지출을 D-Day로 알려줍니다.
 
 ### 지출 관리 (Expense Log)
-> <img width="1909" alt="지출관리(페이지2)" src="https://github.com/user-attachments/assets/dc89cb2f-85ca-4042-a760-a9da1bb1b105" />
+> <a href="https://github.com/user-attachments/assets/dc89cb2f-85ca-4042-a760-a9da1bb1b105" target="_blank">
+<img width="1909" alt="지출관리(페이지2)" src="https://github.com/user-attachments/assets/dc89cb2f-85ca-4042-a760-a9da1bb1b105" />
+</a>
 
 일상적인 지출을 기록하고 AI의 조언을 받는 공간입니다.
 * **지출 내역:** 날짜, 금액, 카테고리를 입력하는 폼과 최근 지출 리스트를 보여줍니다.
