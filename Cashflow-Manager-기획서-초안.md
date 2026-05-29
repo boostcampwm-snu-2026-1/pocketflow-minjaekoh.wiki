@@ -46,7 +46,7 @@ Cashflow Manager는 단순 지출 기록을 넘어, 앞으로의 현금흐름을
 ## 4. 화면 구성 및 흐름
 
 ### 메인 대시보드 (Home)
-> <img width="1906" height="853" alt="메인 대시보드" src="https://github.com/user-attachments/assets/8ef77e25-d210-4417-be70-898f4a00458d" />
+> <img width="1906" alt="메인 대시보드" src="https://github.com/user-attachments/assets/8ef77e25-d210-4417-be70-898f4a00458d" />
 
 현재 재무 상태를 한눈에 파악하는 화면입니다.
 * **상단 KPI:** 오늘 사용 가능 금액과 예상 월말 잔액 등을 요약해서 보여줍니다.
@@ -54,14 +54,14 @@ Cashflow Manager는 단순 지출 기록을 넘어, 앞으로의 현금흐름을
 * **다가오는 지출:** 곧 결제일이 다가오는 지출을 D-Day로 알려줍니다.
 
 ### 지출 관리 (Expense Log)
-> <img width="1909" height="853" alt="지출관리(페이지2)" src="https://github.com/user-attachments/assets/dc89cb2f-85ca-4042-a760-a9da1bb1b105" />
+> <img width="1909" alt="지출관리(페이지2)" src="https://github.com/user-attachments/assets/dc89cb2f-85ca-4042-a760-a9da1bb1b105" />
 
 일상적인 지출을 기록하고 AI의 조언을 받는 공간입니다.
 * **지출 내역:** 날짜, 금액, 카테고리를 입력하는 폼과 최근 지출 리스트를 보여줍니다.
 * **AI 시뮬레이터:** 우측 패널에 사고 싶은 물건을 입력해 즉각적인 현금흐름 타격도를 분석해 봅니다.
 
 ### 정기 지출 설정 (Cashflow Setup)
-> <img width="1906" height="854" alt="정기지출설정(페이지3)" src="https://github.com/user-attachments/assets/79ce2168-d26a-4166-a554-92962ba77497" />
+> <img width="1906" alt="정기지출설정(페이지3)" src="https://github.com/user-attachments/assets/79ce2168-d26a-4166-a554-92962ba77497" />
 
 현금흐름 예측의 뼈대가 되는 기초 지출 데이터를 세팅합니다.
 * 매달 고정적으로 나가는 돈(좌측)과 구매 주기가 있는 준고정비(중앙)를 나누어 등록합니다.
